@@ -1,0 +1,14 @@
+{
+  "FormKey": "000F9C:JPerluxo Mod.esp",
+  "EditorID": "JPerluxoCoat",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "Armor\\KnightUnderArmor\\MaxonCoat.BGSM",
+      "ReplacementMaterial": "Armor\\JPerluxo\\JPerluxoCoat.bgsm"
+    },
+    {
+      "OriginalMaterial": "armor\\knightunderarmor\\knightbodyblack.bgsm",
+      "ReplacementMaterial": "armor\\knightunderarmor\\knightbody.bgsm"
+    }
+  ]
+}

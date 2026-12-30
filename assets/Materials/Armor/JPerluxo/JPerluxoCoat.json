@@ -1,0 +1,18 @@
+{
+  "sDiffuseTexture": "Armor/JPerluxo/JPerluxoCoat_d.dds",
+  "sNormalTexture": "Armor/KnightUnderArmor/MaxonCoat_n.dds",
+  "sSmoothSpecTexture": "Armor/JPerluxo/JPerluxoCoat_s.dds",
+  "fRimPower": 2.0,
+  "fSubsurfaceLightingRolloff": 0.3,
+  "bSpecularEnabled": true,
+  "cSpecularColor": "#ffffff",
+  "fSpecularMult": 1.0,
+  "sRootMaterialPath": "template/ArmorTemplate_Wet.bgsm",
+  "bCastShadows": true,
+  "fGrayscaleToPaletteScale": 0.5019608,
+  "bTileU": true,
+  "bTileV": true,
+  "fAlphaTestRef": 127,
+  "bAlphaTest": true,
+  "bTwoSided": true
+}

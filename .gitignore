@@ -1,0 +1,28 @@
+# Build folder in case local compilation is needed for testing
+build/
+/Data/
+
+# Binaries and converted textures (handled by GitHub Actions)
+*.esp
+*.esm
+*.esl
+*.bsa
+*.ba2
+*.dds
+
+# Mutagen / Spriggit / Logs
+*.log
+*.tmp
+logs/
+
+# Windows and Mac junk files
+Thumbs.db
+Thumbs.db:encryptable
+desktop.ini
+.DS_Store
+
+# Local VS Code settings
+.vscode/
+.idea/
+*.suo
+*.user

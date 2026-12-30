@@ -1,0 +1,52 @@
+{
+  "FormKey": "000F99:JPerluxo Mod.esp",
+  "EditorID": "AAClothesJPerluxoCoatArmor",
+  "BodyTemplate": {
+    "FirstPersonFlags": [
+      "Body",
+      "TorsoArmor",
+      "LeftArmArmor",
+      "RightArmArmor",
+      "LeftLegArmor",
+      "RightLegArmor",
+      "Pipboy"
+    ]
+  },
+  "Race": "013746:Fallout4.esm",
+  "Priority": {
+    "Male": 0,
+    "Female": 0
+  },
+  "WeightSliderEnabled": {
+    "Male": false,
+    "Female": false
+  },
+  "Unknown": 2,
+  "Unknown2": 23,
+  "WorldModel": {
+    "Male": {
+      "File": "Armor\\Maxson\\MaxsonCoat.nif",
+      "MaterialSwap": "000F9C:JPerluxo Mod.esp"
+    },
+    "Female": {
+      "File": "Armor\\Maxson\\MaxonCoatF.nif",
+      "MaterialSwap": "000F9C:JPerluxo Mod.esp"
+    }
+  },
+  "FirstPersonModel": {
+    "Male": {
+      "File": "Armor\\Maxson\\MaxsonCoat1stPerson.nif",
+      "MaterialSwap": "000F9C:JPerluxo Mod.esp"
+    },
+    "Female": {
+      "File": "Armor\\Maxson\\MaxonCoatF1stPerson.nif",
+      "MaterialSwap": "000F9C:JPerluxo Mod.esp"
+    }
+  },
+  "AdditionalRaces": [
+    "0EAFB6:Fallout4.esm",
+    "0E8D09:Fallout4.esm",
+    "10BD65:Fallout4.esm"
+  ],
+  "BoneData": {}
+}

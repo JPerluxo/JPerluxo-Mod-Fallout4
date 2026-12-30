@@ -1,0 +1,82 @@
+name: Build
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: windows-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '8.0.x'
+
+      - name: Install Spriggit CLI
+        run: dotnet tool install --global Spriggit.Cli
+
+      - name: Download Texconv
+        run: |
+          Invoke-WebRequest -Uri "https://github.com/microsoft/DirectXTex/releases/latest/download/texconv.exe" -OutFile "texconv.exe"
+
+      - name: Convert Textures (PNG to DDS)
+        shell: pwsh
+        run: |
+          if (!(Test-Path "assets")) {
+              Write-Host "Assets folder not found. Skipping textures."
+          } else {
+              New-Item -ItemType Directory -Force -Path "build\Data" | Out-Null
+
+              Get-ChildItem -Path "assets" -Filter "*.png" -Recurse | ForEach-Object {
+                  $basePath = (Resolve-Path "assets").Path
+                  $relativePath = $_.FullName.Substring($basePath.Length + 1)
+
+                  $destFolder = Join-Path "build\Data" (Split-Path $relativePath -Parent)
+                  New-Item -ItemType Directory -Force -Path $destFolder | Out-Null
+
+                  $name = $_.BaseName.ToLowerInvariant()
+                  if ($name -match '(_n|_s)$') {
+                      $format = "BC5_UNORM"
+                  } else {
+                      $format = "BC3_UNORM"
+                  }
+
+                  Write-Host "Converting ($format): $relativePath"
+                  .\texconv.exe -f $format -m 0 -y -o $destFolder $_.FullName
+              }
+          }
+
+      - name: Copy Materials
+        shell: pwsh
+        run: |
+          if (!(Test-Path "assets\Materials")) {
+              Write-Host "Materials folder not found. Skipping materials."
+          } else {
+              $basePath = (Resolve-Path "assets\Materials").Path
+
+              Get-ChildItem -Path "assets\Materials" -Filter "*.json" -File -Recurse | ForEach-Object {
+                  $relativePath = $_.FullName.Substring($basePath.Length + 1)
+                  $destRelativePath = [System.IO.Path]::ChangeExtension($relativePath, ".bgsm")
+                  $destFile = Join-Path "build\Data\Materials" $destRelativePath
+                  $destFolder = Split-Path $destFile -Parent
+
+                  New-Item -ItemType Directory -Force -Path $destFolder | Out-Null
+
+                  Write-Host "Copying: $relativePath -> $destRelativePath"
+                  Copy-Item -Path $_.FullName -Destination $destFile -Force
+              }
+          }
+
+      - name: Compile ESP with Spriggit
+        run: |
+          spriggit deserialize -i src -o "build\Data\JPerluxo Mod.esp"
+
+      - name: Upload Mod Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: JPerluxo Mod
+          path: build\Data\

@@ -1,0 +1,18 @@
+{
+  "SpriggitSource": {
+    "PackageName": "Spriggit.Json.Fallout4",
+    "Version": 0.41
+  },
+  "ModKey": "JPerluxo Mod.esp",
+  "GameRelease": "Fallout4",
+  "ModHeader": {
+    "Author": "JPerluxo",
+    "Description": "A standalone custom armor set for Fallout 4.",
+    "MasterReferences": [
+      {
+        "Master": "Fallout4.esm",
+        "FileSize": 0
+      }
+    ]
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "FormKey": "000F9B:JPerluxo Mod.esp",
+  "EditorID": "ClothesJPerluxoCoat",
+  "PreviewTransform": "000F9A:JPerluxo Mod.esp",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "JPerluxo's Battlecoat"
+  },
+  "ObjectEffect": "165555:Fallout4.esm",
+  "WorldModel": {
+    "Male": {
+      "Model": {
+        "File": "Armor\\KnightUnderArmor\\MaxsonCoatGO.nif",
+        "MaterialSwap": "000F9C:JPerluxo Mod.esp"
+      }
+    }
+  },
+  "BipedBodyTemplate": {
+    "FirstPersonFlags": [
+      "Body",
+      "LeftHand",
+      "RightHand",
+      "TorsoUnderArmor",
+      "LeftArmUnderArmor",
+      "RightArmUnderArmor",
+      "LeftLegUnderArmor",
+      "RightLegUnderArmor",
+      "TorsoArmor",
+      "LeftArmArmor",
+      "RightArmArmor",
+      "LeftLegArmor",
+      "RightLegArmor"
+    ]
+  },
+  "Race": "013746:Fallout4.esm",
+  "Keywords": [
+    "07820B:Fallout4.esm",
+    "20DE40:Fallout4.esm",
+    "155046:Fallout4.esm"
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "InstanceNaming": "20DE44:Fallout4.esm",
+  "Armatures": [
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "1A7850:Fallout4.esm"
+    },
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "000F99:JPerluxo Mod.esp"
+    }
+  ],
+  "Value": 400,
+  "Weight": 20,
+  "ArmorRating": 50,
+  "Unused": "0000",
+  "AttachParentSlots": [
+    "20DE3E:Fallout4.esm"
+  ],
+  "ObjectTemplates": [
+    {
+      "Default": true
+    },
+    {
+      "Keywords": [
+        "20DE43:Fallout4.esm"
+      ],
+      "Includes": [
+        {
+          "Mod": "20DE3F:Fallout4.esm",
+          "DontUseAll": true
+        }
+      ]
+    }
+  ]
+}
