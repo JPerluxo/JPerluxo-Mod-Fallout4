@@ -5,6 +5,8 @@
 
 A standalone custom armor set for [Fallout 4](https://store.steampowered.com/app/377160/Fallout_4/).
 
+[![itch.io](https://img.shields.io/badge/Download_On_Itch.io-ff2449?style=for-the-badge&logo=itch.io&logoColor=white)](https://jperluxo.itch.io/jperluxo-mod-fallout4)
+
 **Requirements:**
 - Fallout 4
 - No DLC required — just the base game.
@@ -43,7 +45,7 @@ A standalone custom armor set for [Fallout 4](https://store.steampowered.com/app
 ## Release
 
 1. **Download the mod:**
-   - Get the latest release from the [GitHub Releases page](https://github.com/JPerluxo/JPerluxo-Mod-Fallout4/releases).
+   - Get the latest release from [itch.io](https://jperluxo.itch.io/jperluxo-mod-fallout4) or the [GitHub Releases page](https://github.com/JPerluxo/JPerluxo-Mod-Fallout4/releases).
 
 2. **Install it:**
    - Manually: extract the archive into your Fallout 4 `Data` folder.
