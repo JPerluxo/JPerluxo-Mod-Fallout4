@@ -1,6 +1,11 @@
 {
   "FormKey": "000F9B:JPerluxo Mod.esp",
+  "VersionControl": 13727,
   "EditorID": "ClothesJPerluxoCoat",
+  "ObjectBounds": {
+    "First": "-12, -11, 0",
+    "Second": "12, 11, 6"
+  },
   "PreviewTransform": "000F9A:JPerluxo Mod.esp",
   "Name": {
     "TargetLanguage": "English",
@@ -11,6 +16,7 @@
     "Male": {
       "Model": {
         "File": "Armor\\KnightUnderArmor\\MaxsonCoatGO.nif",
+        "Data": "0x0400000000000000000000000000000000000000",
         "MaterialSwap": "000F9C:JPerluxo Mod.esp"
       }
     }
@@ -56,7 +62,7 @@
   "Value": 400,
   "Weight": 20.0,
   "ArmorRating": 50,
-  "Unused": "0x000041",
+  "Unused": "0x000000",
   "AttachParentSlots": [
     "20DE3E:Fallout4.esm"
   ],

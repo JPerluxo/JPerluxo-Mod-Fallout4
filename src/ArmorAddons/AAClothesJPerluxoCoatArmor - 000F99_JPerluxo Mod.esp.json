@@ -1,5 +1,6 @@
 {
   "FormKey": "000F99:JPerluxo Mod.esp",
+  "VersionControl": 13727,
   "EditorID": "AAClothesJPerluxoCoatArmor",
   "BodyTemplate": {
     "FirstPersonFlags": [
@@ -26,20 +27,24 @@
   "WorldModel": {
     "Male": {
       "File": "Armor\\Maxson\\MaxsonCoat.nif",
+      "Data": "0x0400000000000000000000000000000000000000",
       "MaterialSwap": "000F9C:JPerluxo Mod.esp"
     },
     "Female": {
       "File": "Armor\\Maxson\\MaxonCoatF.nif",
+      "Data": "0x0400000000000000000000000000000000000000",
       "MaterialSwap": "000F9C:JPerluxo Mod.esp"
     }
   },
   "FirstPersonModel": {
     "Male": {
       "File": "Armor\\Maxson\\MaxsonCoat1stPerson.nif",
+      "Data": "0x0400000000000000000000000000000000000000",
       "MaterialSwap": "000F9C:JPerluxo Mod.esp"
     },
     "Female": {
       "File": "Armor\\Maxson\\MaxonCoatF1stPerson.nif",
+      "Data": "0x0400000000000000000000000000000000000000",
       "MaterialSwap": "000F9C:JPerluxo Mod.esp"
     }
   },
