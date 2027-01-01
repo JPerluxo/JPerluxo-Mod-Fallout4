@@ -16,7 +16,6 @@
     "Male": {
       "Model": {
         "File": "Armor\\KnightUnderArmor\\MaxsonCoatGO.nif",
-        "Data": "0x0400000000000000000000000000000000000000",
         "MaterialSwap": "000F9C:JPerluxo Mod.esp"
       }
     }
